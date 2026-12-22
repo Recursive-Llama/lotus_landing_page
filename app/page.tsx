@@ -1,24 +1,17 @@
 import SpiralBackground from "./components/SpiralBackground";
-import GlyphOrbs from "./components/GlyphOrbs";
-import Hero from "./components/Hero";
-import Page2 from "./components/Page2";
+import Landing from "./components/Landing";
 
 export default function Home() {
   return (
-    <main className="relative bg-[#0a0b10]">
-      {/* Landing Page */}
-      <div id="hero" className="relative min-h-screen">
-        <SpiralBackground />
-        <GlyphOrbs hideGlyphs={false} />
-        <Hero />
-      </div>
-      
-      {/* Page 2 */}
-      <div id="page2" className="relative min-h-screen">
-        <SpiralBackground />
-        <GlyphOrbs hideGlyphs={true} />
-        <Page2 />
-      </div>
-    </main>
+    <div className="relative min-h-[100svh] overflow-hidden bg-[#0a0b10]">
+      <SpiralBackground />
+      {/* Quiet the spiral behind the words */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0"
+        style={{ background: "linear-gradient(90deg, rgba(10,11,16,.88) 0%, rgba(10,11,16,.66) 50%, rgba(10,11,16,.15) 100%)" }}
+      />
+      <Landing />
+    </div>
   );
 }

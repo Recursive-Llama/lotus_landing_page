@@ -1,8 +1,10 @@
 export const LINKS = {
-  github: "https://github.com/Recursive-Llama",
-  twitter: "https://x.com/LotusProtocol",
-  telegram: "https://t.me/lotus_protocol",
-  dexscreener: "https://dexscreener.com/solana/dk2hz2joymeucamyyh4hnrwdbjwqmnzvr1ttrujb65e",
+  github: "https://github.com/the-lotus-protocol",
+  research: "https://github.com/the-lotus-protocol/research",
+  atlas: "https://github.com/the-lotus-protocol/research/blob/main/CURRENT.md#atlas--autonomous-intelligence",
+  sandbox: "https://www.guyphipps.dev/#sandbox-exhibit-view",
+  timeline: "https://github.com/the-lotus-protocol/research/blob/main/TIMELINE.md",
+  founder: "https://www.guyphipps.dev/",
 };
 
 export type GlyphConfig = { char: string; label: string; t: number };

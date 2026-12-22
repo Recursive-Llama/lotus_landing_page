@@ -13,20 +13,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Lotus — private, open-source AI that remembers",
+  title: "Lotus Protocol Labs — exploring the architecture of intelligence",
   description:
-    "Lotus is a private, open-source AI that remembers. It learns with you, grows with you, and keeps your data yours.",
-  metadataBase: new URL("https://lotusprotocol.xyz"),
+    "An independent AI research lab investigating how intelligence can become more capable as knowledge, experience and complexity accumulate.",
+  metadataBase: new URL("https://www.lotusprotocol.xyz"),
   openGraph: {
-    title: "Lotus — private, open-source AI that remembers",
+    title: "Lotus Protocol Labs — exploring the architecture of intelligence",
     description:
-      "Lotus is a private, open-source AI that remembers. It learns with you, grows with you, and keeps your data yours.",
+      "An independent AI research lab investigating how intelligence can become more capable as knowledge, experience and complexity accumulate.",
     images: [
       {
         url: "/social-card.png",
         width: 1200,
         height: 630,
-        alt: "Lotus",
+        alt: "Lotus Protocol Labs",
       },
     ],
   },
