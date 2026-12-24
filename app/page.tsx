@@ -9,7 +9,7 @@ export default function Home() {
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0"
-        style={{ background: "linear-gradient(90deg, rgba(10,11,16,.88) 0%, rgba(10,11,16,.66) 50%, rgba(10,11,16,.15) 100%)" }}
+        style={{ background: "linear-gradient(90deg, rgba(10,11,16,.84) 0%, rgba(10,11,16,.56) 45%, rgba(10,11,16,0) 85%)" }}
       />
       <Landing />
     </div>

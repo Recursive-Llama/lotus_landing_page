@@ -1,8 +1,6 @@
 export const LINKS = {
   github: "https://github.com/the-lotus-protocol",
   research: "https://github.com/the-lotus-protocol/research",
-  atlas: "https://github.com/the-lotus-protocol/research/blob/main/CURRENT.md#atlas--autonomous-intelligence",
-  sandbox: "https://www.guyphipps.dev/#sandbox-exhibit-view",
   timeline: "https://github.com/the-lotus-protocol/research/blob/main/TIMELINE.md",
   founder: "https://www.guyphipps.dev/",
 };
