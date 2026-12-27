@@ -5,7 +5,7 @@ export default function Landing() {
   return (
     <div className="relative z-10 mx-auto flex min-h-[100svh] max-w-6xl flex-col px-6 py-7 md:px-10">
       <header className="flex items-center justify-between text-[15px]">
-        <Image src="/lotus-protocol-labs-logo.png" alt="Lotus Protocol Labs" width={480} height={366} className="h-12 w-auto md:h-16" priority unoptimized />
+        <Image src="/lotus-protocol-labs-teal.png" alt="Lotus Protocol Labs" width={480} height={368} className="h-12 w-auto md:h-16" priority unoptimized />
         <a className="py-2 text-white/80 underline-offset-4 hover:text-white hover:underline" href={LINKS.founder}>
           Founder
         </a>
